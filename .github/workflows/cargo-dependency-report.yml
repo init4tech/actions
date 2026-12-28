@@ -52,7 +52,7 @@ jobs:
             rustup toolchain install
           fi
 
-      - uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-deny@${{ inputs.cargo-deny-version }}
 
